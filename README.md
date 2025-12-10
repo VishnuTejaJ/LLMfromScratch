@@ -67,22 +67,29 @@ model = GPTModel(GPT_CONFIG_124M)
 
 # Setup
 
+```python
 tokenizer = tiktoken.get_encoding("gpt2")
 with open("the-verdict.txt", "r", encoding="utf-8") as f:
 text_data = f.read()
+```
 
 # Create DataLoaders
 
+```python
 train_loader = create_dataloader_v1(text_data, batch_size=2, max_length=256, stride=256)
 val_loader = create_dataloader_v1(text_data, batch_size=2, max_length=256, stride=256)
+```
 
 # Initialize Model
 
+```python
 model = GPTModel(GPT_CONFIG_124M)
 optimizer = torch.optim.AdamW(model.parameters(), lr=0.0004, weight_decay=0.1)
+```
 
 # Train
 
+```python
 train_model_simple(
 model, train_loader, val_loader, optimizer,
 device=torch.device("cpu"),
@@ -90,8 +97,7 @@ num_epochs=10, eval_freq=5, eval_iter=5,
 start_context="Every effort moves you",
 tokenizer=tokenizer
 )
-
-````
+```
 
 ### Loading Pretrained Weights
 
