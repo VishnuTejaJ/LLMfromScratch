@@ -1,4 +1,4 @@
-w# Building an LLM from Scratch
+# Building an LLM from Scratch
 
 This repository contains a modular implementation of a Large Language Model (LLM) built from scratch using PyTorch, based on the architecture of GPT-2. The code is structured to be educational, clean, and easy to understand.
 
