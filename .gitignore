@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model Weights and Checkpoints
+*.pth
+*.pt
+*.ckpt
+gpt2/
+
+# Datasets (large files/zips)
+*.zip
+*.csv
+sms_spam_collection/
+
+# Environment
+.env
+.venv
+env/
+venv/
+llmfromscratch/
+
+# Data files
+*.json
